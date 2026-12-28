@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "com.huangjunjie.youporn",
+  "name": "YouPorn",
+  "version": "1.0.0",
+  "author": {
+    "name": "黄俊杰"
+  },
+  "description": "YouPorn（www.youporn.com）：最新/热门、完整分类/标签（82 个）、搜索、详情播放；付费/登录内容不绕过",
+  "type": "video",
+  "adult": true,
+  "minAppVersion": "1.0.0",
+  "entry": "main.js",
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "permissions": {
+    "http": [
+      "youporn.com",
+      "*.youporn.com",
+      "ypncdn.com",
+      "*.ypncdn.com",
+      "phncdn.com",
+      "*.phncdn.com"
+    ],
+    "media": [
+      "youporn.com",
+      "*.youporn.com",
+      "ypncdn.com",
+      "*.ypncdn.com",
+      "phncdn.com",
+      "*.phncdn.com"
+    ]
+  },
+  "integrity": {
+    "files": {
+      "main.js": "sha256-TwIuJkplGZa4KA/YOKwsAi9XiqVujGJ1gCxx6W3c/Gw="
+    }
+  }
+}

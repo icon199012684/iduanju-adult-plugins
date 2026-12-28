@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "com.huangjunjie.eporner",
+  "name": "Eporner",
+  "version": "1.0.0",
+  "author": {
+    "name": "黄俊杰"
+  },
+  "description": "Eporner（www.eporner.com）：最新/热门、完整分类/标签（84 个）、搜索、详情播放；付费/登录内容不绕过",
+  "type": "video",
+  "adult": true,
+  "minAppVersion": "1.0.0",
+  "entry": "main.js",
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "permissions": {
+    "http": [
+      "eporner.com",
+      "*.eporner.com"
+    ],
+    "media": [
+      "eporner.com",
+      "*.eporner.com"
+    ]
+  },
+  "integrity": {
+    "files": {
+      "main.js": "sha256-x6HU68FzY3O8QouLruUK5JM/o8ZKDXG1EV/TqBN200g="
+    }
+  }
+}

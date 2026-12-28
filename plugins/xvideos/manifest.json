@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "com.huangjunjie.xvideos",
+  "name": "XVIDEOS",
+  "version": "1.0.0",
+  "author": {
+    "name": "黄俊杰"
+  },
+  "description": "XVIDEOS（www.xvideos.com）：最新/热门、完整分类/标签（2000 个）、搜索、详情播放；付费/登录内容不绕过",
+  "type": "video",
+  "adult": true,
+  "minAppVersion": "1.0.0",
+  "entry": "main.js",
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "permissions": {
+    "http": [
+      "xvideos.com",
+      "*.xvideos.com",
+      "xvideos-cdn.com",
+      "*.xvideos-cdn.com"
+    ],
+    "media": [
+      "xvideos.com",
+      "*.xvideos.com",
+      "xvideos-cdn.com",
+      "*.xvideos-cdn.com"
+    ]
+  },
+  "integrity": {
+    "files": {
+      "main.js": "sha256-mJFifjDd+gVYr11irQyZMlhudubizu6P0TUmFzuH3Dw="
+    }
+  }
+}

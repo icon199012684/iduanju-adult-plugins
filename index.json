@@ -1,0 +1,158 @@
+{
+  "generatedAt": "2026-12-28",
+  "source": "https://theporndude.com/zh/top-porn-tube-sites",
+  "plugins": [
+    {
+      "slug": "eporner",
+      "name": "Eporner",
+      "version": "1.0.0",
+      "site": "https://www.eporner.com",
+      "categories": 84,
+      "file": "dist/eporner-1.0.0.idjplugin",
+      "testedAt": "2026-12-28",
+      "requests": 9,
+      "tests": [
+        "home: OK (分类 87 个，列表 64 条)",
+        "category /cat/japanese/: OK (58 条)",
+        "category /cat/anal/: OK (58 条)",
+        "search: OK (关键词 anal，57 条)",
+        "detail: OK (标题「Demanding Parole Officer 🥴」)",
+        "cover: OK (HTTP 206 image/jpeg 首块 608B)",
+        "play: OK (4 条流，首选 720p mp4，HTTP 206 video/mp4, application/octet-stream 首块 803B)"
+      ]
+    },
+    {
+      "slug": "porntrex",
+      "name": "PornTrex",
+      "version": "1.0.0",
+      "site": "https://www.porntrex.com",
+      "categories": 95,
+      "file": "dist/porntrex-1.0.0.idjplugin",
+      "testedAt": "2026-12-28",
+      "requests": 9,
+      "tests": [
+        "home: OK (分类 98 个，列表 85 条)",
+        "category /categories/4k-porn/: OK (120 条)",
+        "category /categories/ai/: OK (120 条)",
+        "search: OK (关键词 asian，83 条)",
+        "detail: OK (标题「BadMilfs - Aaliyah Love And Gigi Sweets」)",
+        "cover: OK (HTTP 206 image/jpeg 首块 2048B)",
+        "play: OK (2 条流，首选 720p HD mp4，HTTP 206 video/mp4 首块 2048B)"
+      ]
+    },
+    {
+      "slug": "xvideos",
+      "name": "XVIDEOS",
+      "version": "1.0.0",
+      "site": "https://www.xvideos.com",
+      "categories": 2000,
+      "file": "dist/xvideos-1.0.0.idjplugin",
+      "testedAt": "2026-12-28",
+      "requests": 9,
+      "tests": [
+        "home: OK (分类 2002 个，列表 47 条)",
+        "category /tags/0-pussy: OK (24 条)",
+        "category /tags/1-on-1: OK (24 条)",
+        "search: OK (关键词 anal，24 条)",
+        "detail: OK (标题「Serena Gomez's First Gangbang&excl;&excl」)",
+        "cover: OK (HTTP 206 image/jpeg 首块 2048B)",
+        "play: OK (3 条流，首选 HLS hls，HTTP 206 application/vnd.apple.mpegurl playlist OK)"
+      ]
+    },
+    {
+      "slug": "pornhub",
+      "name": "Pornhub",
+      "version": "1.0.0",
+      "site": "https://www.pornhub.com",
+      "categories": 151,
+      "file": "dist/pornhub-1.0.0.idjplugin",
+      "testedAt": "2026-12-28",
+      "requests": 10,
+      "tests": [
+        "home: OK (分类 154 个，列表 32 条)",
+        "category /categories/teen: OK (31 条)",
+        "category /video?c=105: OK (31 条)",
+        "search: OK (关键词 anal，30 条)",
+        "detail: OK (标题「Busty lingerie model receives huge cream」)",
+        "cover: OK (HTTP 206 image/jpeg 首块 1378B)",
+        "play: OK (4 条流，首选 1080p hls，HTTP 206 application/vnd.apple.mpegurl playlist OK)"
+      ]
+    },
+    {
+      "slug": "youporn",
+      "name": "YouPorn",
+      "version": "1.0.0",
+      "site": "https://www.youporn.com",
+      "categories": 82,
+      "file": "dist/youporn-1.0.0.idjplugin",
+      "testedAt": "2026-12-28",
+      "requests": 11,
+      "tests": [
+        "home: OK (分类 84 个，列表 68 条)",
+        "category /category/bigdick/: OK (39 条)",
+        "category /category/bigtits/: OK (39 条)",
+        "search: OK (关键词 asian，31 条)",
+        "detail: OK (标题「Horny girlfriend sneaks into her friend 」)",
+        "cover: OK (HTTP 200 image/jpeg 首块 1000B)",
+        "play: OK (8 条流，首选 1080p hls，HTTP 206 application/vnd.apple.mpegurl playlist OK)"
+      ]
+    },
+    {
+      "slug": "thumbzilla",
+      "name": "Thumbzilla",
+      "version": "1.0.0",
+      "site": "https://www.thumbzilla.com",
+      "categories": 39,
+      "file": "dist/thumbzilla-1.0.0.idjplugin",
+      "testedAt": "2026-12-28",
+      "requests": 11,
+      "tests": [
+        "home: OK (分类 41 个，列表 47 条)",
+        "category /category/anal/: OK (31 条)",
+        "category /category/amateur/: OK (31 条)",
+        "search: OK (关键词 anal，31 条)",
+        "detail: OK (标题「I Sucked His Cock Outdoors Before He Ate」)",
+        "cover: OK (HTTP 206 image/jpeg 首块 2048B)",
+        "play: OK (8 条流，首选 1080p hls，HTTP 206 application/vnd.apple.mpegurl playlist OK)"
+      ]
+    },
+    {
+      "slug": "tube8",
+      "name": "Tube8",
+      "version": "1.0.0",
+      "site": "https://www.tube8.com",
+      "categories": 75,
+      "file": "dist/tube8-1.0.0.idjplugin",
+      "testedAt": "2026-12-28",
+      "requests": 11,
+      "tests": [
+        "home: OK (分类 77 个，列表 58 条)",
+        "category /cat/doublepenetration/: OK (31 条)",
+        "category /cat/bondage/: OK (31 条)",
+        "search: OK (关键词 anal，31 条)",
+        "detail: OK (标题「BANGBROS - MIA KHALIFA Shows Off Her Big」)",
+        "cover: OK (HTTP 200 image/jpeg 首块 1001B)",
+        "play: OK (8 条流，首选 1080p hls，HTTP 206 application/vnd.apple.mpegurl playlist OK)"
+      ]
+    },
+    {
+      "slug": "redtube",
+      "name": "RedTube",
+      "version": "1.0.0",
+      "site": "https://www.redtube.com",
+      "categories": 77,
+      "file": "dist/redtube-1.0.0.idjplugin",
+      "testedAt": "2026-12-28",
+      "requests": 11,
+      "tests": [
+        "home: OK (分类 79 个，列表 36 条)",
+        "category /redtube/amateur: OK (31 条)",
+        "category /redtube/anal: OK (31 条)",
+        "search: OK (关键词 anal，31 条)",
+        "detail: OK (标题「Don't Missed This Hot Stepsis Get Fucked」)",
+        "cover: OK (HTTP 206 image/jpeg 首块 2048B)",
+        "play: OK (8 条流，首选 1080p hls，HTTP 206 application/vnd.apple.mpegurl playlist OK)"
+      ]
+    }
+  ]
+}

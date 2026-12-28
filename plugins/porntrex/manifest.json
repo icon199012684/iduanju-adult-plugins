@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "com.huangjunjie.porntrex",
+  "name": "PornTrex",
+  "version": "1.0.0",
+  "author": {
+    "name": "黄俊杰"
+  },
+  "description": "PornTrex（www.porntrex.com）：最新/热门、完整分类/标签（95 个）、搜索、详情播放；付费/登录内容不绕过",
+  "type": "video",
+  "adult": true,
+  "minAppVersion": "1.0.0",
+  "entry": "main.js",
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "permissions": {
+    "http": [
+      "porntrex.com",
+      "*.porntrex.com",
+      "cdntrex.com",
+      "*.cdntrex.com"
+    ],
+    "media": [
+      "porntrex.com",
+      "*.porntrex.com",
+      "cdntrex.com",
+      "*.cdntrex.com"
+    ]
+  },
+  "integrity": {
+    "files": {
+      "main.js": "sha256-RQMrwWKiDFDkOMcckq1RAyxI+Kf5dO0sNOK0en/GAZc="
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "com.huangjunjie.tube8",
+  "name": "Tube8",
+  "version": "1.0.0",
+  "author": {
+    "name": "黄俊杰"
+  },
+  "description": "Tube8（www.tube8.com）：最新/热门、完整分类/标签（75 个）、搜索、详情播放；付费/登录内容不绕过",
+  "type": "video",
+  "adult": true,
+  "minAppVersion": "1.0.0",
+  "entry": "main.js",
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "permissions": {
+    "http": [
+      "tube8.com",
+      "*.tube8.com",
+      "t8cdn.com",
+      "*.t8cdn.com"
+    ],
+    "media": [
+      "tube8.com",
+      "*.tube8.com",
+      "t8cdn.com",
+      "*.t8cdn.com"
+    ]
+  },
+  "integrity": {
+    "files": {
+      "main.js": "sha256-LBCrypFhRXq0QgJAQAdIItKg7J+tT4Y6C90MlfA0y9E="
+    }
+  }
+}

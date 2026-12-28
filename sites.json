@@ -1,0 +1,442 @@
+{
+  "limits": {
+    "maxRequestsPerSite": 40,
+    "requestDelayMs": 700,
+    "requestTimeoutMs": 25000
+  },
+  "sites": [
+    {
+      "base": "https://www.eporner.com",
+      "categories": {
+        "nameGroup": 2,
+        "regex": "href=\"(/cat/[^\"]+/)\"[^>]*>([^<]{1,60})<",
+        "url": "https://www.eporner.com/cats/",
+        "urlGroup": 1
+      },
+      "categoryPageStyle": "path",
+      "detailPattern": "href=\"(/video-[A-Za-z0-9]+/[^\"]+/)\"",
+      "domains": [
+        "eporner.com",
+        "*.eporner.com"
+      ],
+      "enabled": true,
+      "homeCategories": [
+        {
+          "id": "home:new",
+          "name": "最新",
+          "pageUrl": "/{page}/",
+          "url": "/"
+        },
+        {
+          "id": "home:best",
+          "name": "最佳",
+          "pageUrl": "/best-videos/{page}/",
+          "url": "/best-videos/"
+        },
+        {
+          "id": "home:viewed",
+          "name": "最多观看",
+          "pageUrl": "/most-viewed/{page}/",
+          "url": "/most-viewed/"
+        }
+      ],
+      "name": "Eporner",
+      "searchKeyword": "anal",
+      "searchPageUrl": "/search/{kw}/{page}/",
+      "searchUrl": "/search/{kw}/",
+      "slug": "eporner",
+      "streamType": "eporner",
+      "version": "1.0.0",
+      "searchSlug": true
+    },
+    {
+      "base": "https://www.porntrex.com",
+      "categories": {
+        "nameFromSlug": true,
+        "regex": "href=\"(https://www\\.porntrex\\.com/categories/[^\"]+/)\"",
+        "url": "https://www.porntrex.com/categories/",
+        "urlGroup": 1
+      },
+      "categoryPageStyle": "path",
+      "detailPattern": "href=\"(https://www\\.porntrex\\.com/video/\\d+/[^\"]+)\"",
+      "domains": [
+        "porntrex.com",
+        "*.porntrex.com",
+        "cdntrex.com",
+        "*.cdntrex.com"
+      ],
+      "enabled": true,
+      "homeCategories": [
+        {
+          "id": "home:new",
+          "name": "最新",
+          "pageUrl": "/latest-updates/{page}/",
+          "url": "/latest-updates/"
+        },
+        {
+          "id": "home:popular",
+          "name": "最热门",
+          "pageUrl": "/most-popular/{page}/",
+          "url": "/most-popular/"
+        },
+        {
+          "id": "home:rated",
+          "name": "评分最高",
+          "pageUrl": "/top-rated/{page}/",
+          "url": "/top-rated/"
+        }
+      ],
+      "name": "PornTrex",
+      "searchKeyword": "asian",
+      "searchPageUrl": "/search/{kw}/{page}/",
+      "searchUrl": "/search/{kw}/",
+      "slug": "porntrex",
+      "streamType": "kvs",
+      "version": "1.0.0",
+      "searchSlug": true
+    },
+    {
+      "base": "https://www.xvideos.com",
+      "categories": {
+        "excludeSlugMaxLength": 2,
+        "nameFromSlug": true,
+        "regex": "href=\"(/tags/[^\"]+)\"",
+        "url": "https://www.xvideos.com/tags",
+        "urlGroup": 1
+      },
+      "categoryPageStyle": "path0",
+      "detailPattern": "href=\"(/video\\.[a-z0-9]+/[^\"]+)\"",
+      "domains": [
+        "xvideos.com",
+        "*.xvideos.com",
+        "xvideos-cdn.com",
+        "*.xvideos-cdn.com"
+      ],
+      "enabled": true,
+      "homeCategories": [
+        {
+          "id": "home:new",
+          "name": "最新",
+          "pageUrl": "/new/{page0}",
+          "url": "/"
+        },
+        {
+          "id": "home:best",
+          "name": "最佳",
+          "pageUrl": "/best/{page0}",
+          "url": "/best/"
+        }
+      ],
+      "name": "XVIDEOS",
+      "searchKeyword": "anal",
+      "searchPageUrl": "/?k={kw}&p={page0}",
+      "searchUrl": "/?k={kw}",
+      "slug": "xvideos",
+      "streamType": "xvideos",
+      "version": "1.0.0"
+    },
+    {
+      "base": "https://www.pornhub.com",
+      "categories": {
+        "type": "pornhubJson",
+        "url": "https://www.pornhub.com/categories"
+      },
+      "categoryPageStyle": "query",
+      "detailPattern": "href=\"(/view_video\\.php\\?viewkey=[^\"&]+)\"",
+      "domains": [
+        "pornhub.com",
+        "*.pornhub.com",
+        "phncdn.com",
+        "*.phncdn.com"
+      ],
+      "enabled": true,
+      "homeCategories": [
+        {
+          "id": "home:new",
+          "name": "最新",
+          "pageUrl": "/video?page={page}",
+          "url": "/video"
+        },
+        {
+          "id": "home:viewed",
+          "name": "最多观看",
+          "pageUrl": "/video?o=mv&page={page}",
+          "url": "/video?o=mv"
+        },
+        {
+          "id": "home:rated",
+          "name": "评分最高",
+          "pageUrl": "/video?o=tr&page={page}",
+          "url": "/video?o=tr"
+        }
+      ],
+      "name": "Pornhub",
+      "searchKeyword": "anal",
+      "searchPageUrl": "/video/search?search={kw}&page={page}",
+      "searchUrl": "/video/search?search={kw}",
+      "slug": "pornhub",
+      "streamType": "mediaDefinitions",
+      "version": "1.0.0"
+    },
+    {
+      "base": "https://www.youporn.com",
+      "categories": {
+        "nameFromSlug": true,
+        "regex": "href=\"(/category/[^\"]+/)\"",
+        "url": "https://www.youporn.com/categories/",
+        "urlGroup": 1
+      },
+      "categoryPageStyle": "query",
+      "detailPattern": "href=\"(/watch/\\d+/)\"",
+      "domains": [
+        "youporn.com",
+        "*.youporn.com",
+        "ypncdn.com",
+        "*.ypncdn.com",
+        "phncdn.com",
+        "*.phncdn.com"
+      ],
+      "enabled": true,
+      "homeCategories": [
+        {
+          "id": "home:new",
+          "name": "最新",
+          "pageUrl": "/?page={page}",
+          "url": "/"
+        },
+        {
+          "id": "home:viewed",
+          "name": "最多观看",
+          "pageUrl": "/mostviewed/?page={page}",
+          "url": "/mostviewed/"
+        }
+      ],
+      "name": "YouPorn",
+      "searchKeyword": "asian",
+      "searchPageUrl": "/search/?query={kw}&page={page}",
+      "searchUrl": "/search/?query={kw}",
+      "slug": "youporn",
+      "streamType": "mediaDefinitions",
+      "version": "1.0.0"
+    },
+    {
+      "base": "https://www.thumbzilla.com",
+      "categories": {
+        "nameFromSlug": true,
+        "regex": "href=\"(/category/[^\"]+/)\"",
+        "url": "https://www.thumbzilla.com/categories/",
+        "urlGroup": 1
+      },
+      "categoryPageStyle": "query",
+      "detailPattern": "href=\"(/watch/\\d+/)\"",
+      "domains": [
+        "thumbzilla.com",
+        "*.thumbzilla.com",
+        "ypncdn.com",
+        "*.ypncdn.com",
+        "phncdn.com",
+        "*.phncdn.com"
+      ],
+      "enabled": true,
+      "homeCategories": [
+        {
+          "id": "home:new",
+          "name": "最新",
+          "pageUrl": "/?page={page}",
+          "url": "/"
+        },
+        {
+          "id": "home:viewed",
+          "name": "最多观看",
+          "pageUrl": "/mostviewed/?page={page}",
+          "url": "/mostviewed/"
+        }
+      ],
+      "name": "Thumbzilla",
+      "searchKeyword": "anal",
+      "searchPageUrl": "/search/?query={kw}&page={page}",
+      "searchUrl": "/search/?query={kw}",
+      "slug": "thumbzilla",
+      "streamType": "mediaDefinitions",
+      "version": "1.0.0"
+    },
+    {
+      "base": "https://www.tube8.com",
+      "categories": {
+        "nameFromSlug": true,
+        "regex": "href=\"(/cat/[^\"]+/)\"",
+        "url": "https://www.tube8.com/categories.html",
+        "urlGroup": 1
+      },
+      "categoryPageStyle": "query",
+      "detailPattern": "href=\"(/porn-video/\\d+/)\"",
+      "domains": [
+        "tube8.com",
+        "*.tube8.com",
+        "t8cdn.com",
+        "*.t8cdn.com"
+      ],
+      "enabled": true,
+      "homeCategories": [
+        {
+          "id": "home:new",
+          "name": "最新",
+          "pageUrl": "/?page={page}",
+          "url": "/"
+        },
+        {
+          "id": "home:viewed",
+          "name": "最多观看",
+          "pageUrl": "/mostviewed.html?page={page}",
+          "url": "/mostviewed.html"
+        }
+      ],
+      "name": "Tube8",
+      "searchKeyword": "anal",
+      "searchPageUrl": "/searches.html?q={kw}&page={page}",
+      "searchUrl": "/searches.html?q={kw}",
+      "slug": "tube8",
+      "streamType": "mediaDefinitions",
+      "version": "1.0.0"
+    },
+    {
+      "base": "https://www.redtube.com",
+      "categories": {
+        "nameGroup": 1,
+        "regex": "aria-label=\"([^\"]+)\" href=\"(/redtube/[^\"]+)\"",
+        "url": "https://www.redtube.com/categories",
+        "urlGroup": 2
+      },
+      "categoryPageStyle": "query",
+      "detailPattern": "href=\"(/\\d{7,})\"",
+      "domains": [
+        "redtube.com",
+        "*.redtube.com",
+        "rdtcdn.com",
+        "*.rdtcdn.com"
+      ],
+      "enabled": true,
+      "homeCategories": [
+        {
+          "id": "home:new",
+          "name": "最新",
+          "pageUrl": "/newest?page={page}",
+          "url": "/newest"
+        },
+        {
+          "id": "home:viewed",
+          "name": "最多观看",
+          "pageUrl": "/mostviewed?page={page}",
+          "url": "/mostviewed"
+        }
+      ],
+      "name": "RedTube",
+      "searchKeyword": "anal",
+      "searchPageUrl": "/?search={kw}&page={page}",
+      "searchUrl": "/?search={kw}",
+      "slug": "redtube",
+      "streamType": "mediaDefinitions",
+      "version": "1.0.0"
+    },
+    {
+      "base": "https://spankbang.com",
+      "enabled": false,
+      "name": "SpankBang",
+      "note": "VM 网络下首页 HTTP 403（Cloudflare/地区封锁），跳过不绕过",
+      "slug": "spankbang"
+    },
+    {
+      "base": "https://sxyprn.com",
+      "enabled": false,
+      "name": "Sxyprn",
+      "note": "VM 网络下首页 HTTP 403，跳过不绕过",
+      "slug": "sxyprn"
+    },
+    {
+      "base": "https://www.fuq.com",
+      "enabled": false,
+      "name": "Fuq",
+      "note": "VM 网络下首页 HTTP 403，跳过不绕过",
+      "slug": "fuq"
+    },
+    {
+      "base": "https://hqporner.com",
+      "enabled": false,
+      "name": "HQporner",
+      "note": "VM 网络下连接超时/无响应，跳过",
+      "slug": "hqporner"
+    },
+    {
+      "base": "https://vporn.com",
+      "enabled": false,
+      "name": "VPorn",
+      "note": "VM 网络下连接超时/无响应，跳过",
+      "slug": "vporn"
+    },
+    {
+      "base": "https://beeg.com",
+      "enabled": false,
+      "name": "Beeg",
+      "note": "首页为 JS 应用壳，静态 HTML 无列表/详情链接，未做",
+      "slug": "beeg"
+    },
+    {
+      "base": "https://hclips.com",
+      "enabled": false,
+      "name": "HClips",
+      "note": "首页静态 HTML 无列表链接（JS 渲染），未做",
+      "slug": "hclips"
+    },
+    {
+      "base": "https://txxx.com",
+      "enabled": false,
+      "name": "Txxx",
+      "note": "首页静态 HTML 无列表链接（JS 渲染），未做",
+      "slug": "txxx"
+    },
+    {
+      "base": "https://hdzog.com",
+      "enabled": false,
+      "name": "HDZog",
+      "note": "首页静态 HTML 无列表链接（JS 渲染），未做",
+      "slug": "hdzog"
+    },
+    {
+      "base": "https://xhamster.com",
+      "enabled": false,
+      "name": "xHamster",
+      "note": "首页为 JS/年龄验证壳，静态 HTML 无列表，未做不绕过",
+      "slug": "xhamster"
+    },
+    {
+      "base": "https://www.xnxx.com",
+      "enabled": false,
+      "name": "XNXX",
+      "note": "首页静态 HTML 几乎无列表链接，未做（结构与 XVIDEOS 相近，后续可按 xvideos 模板适配）",
+      "slug": "xnxx"
+    },
+    {
+      "base": "https://www.porndig.com",
+      "enabled": false,
+      "name": "PornDig",
+      "note": "列表/分类可抓，但播放流在 JS 播放器接口里，详情页只有预览 clip，未提取到正片流，跳过不硬凑",
+      "slug": "porndig"
+    },
+    {
+      "base": "https://www.drtuber.com",
+      "enabled": false,
+      "name": "DrTuber",
+      "note": "列表可抓，播放流在 JS 播放器接口里，详情/embed 页无直链，跳过不硬凑",
+      "slug": "drtuber"
+    },
+    {
+      "base": "https://fapvid.com",
+      "enabled": false,
+      "name": "FapVid",
+      "note": "首页未识别到详情链接结构，未做",
+      "slug": "fapvid"
+    }
+  ],
+  "source": "https://theporndude.com/zh/top-porn-tube-sites",
+  "sourceNote": "榜单页被 browser.open 域名策略拦截，未绕过抓取；站点名单为人工整理的榜单常见 tube 站，逐站实测可达性后写入。每日运行时脚本可尝试合规抓取榜单更新名单，抓不到则用本配置名单并在 report.md 注明。"
+}

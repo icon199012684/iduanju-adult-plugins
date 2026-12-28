@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "com.huangjunjie.pornhub",
+  "name": "Pornhub",
+  "version": "1.0.0",
+  "author": {
+    "name": "黄俊杰"
+  },
+  "description": "Pornhub（www.pornhub.com）：最新/热门、完整分类/标签（151 个）、搜索、详情播放；付费/登录内容不绕过",
+  "type": "video",
+  "adult": true,
+  "minAppVersion": "1.0.0",
+  "entry": "main.js",
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "permissions": {
+    "http": [
+      "pornhub.com",
+      "*.pornhub.com",
+      "phncdn.com",
+      "*.phncdn.com"
+    ],
+    "media": [
+      "pornhub.com",
+      "*.pornhub.com",
+      "phncdn.com",
+      "*.phncdn.com"
+    ]
+  },
+  "integrity": {
+    "files": {
+      "main.js": "sha256-Sr13NEi+WIOcbCWL0xQH76N+nar8vBTW0osUCCiN81c="
+    }
+  }
+}

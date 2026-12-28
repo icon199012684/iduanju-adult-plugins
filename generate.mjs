@@ -316,6 +316,19 @@ async function main() {
   writeFileSync(join(ROOT, 'index.json'), JSON.stringify({
     generatedAt: today, source: config.source, plugins: index,
   }, null, 2) + '\n');
+  // i短剧订阅格式：{name, plugins:[{id,name,manifest,type,adult,version,description}]}
+  // manifest 用相对路径，app 按订阅 URL 解析；仓库公开时订阅链接为 raw .../subscription.json，
+  // 私有仓库 app 无鉴权拉不到，只能下载 .idjplugin 本地导入。
+  writeFileSync(join(ROOT, 'subscription.json'), JSON.stringify({
+    name: 'iduanju-adult-plugins',
+    plugins: index.map(e => {
+      const m = JSON.parse(readFileSync(join(ROOT, 'plugins', e.slug, 'manifest.json'), 'utf8'));
+      return {
+        id: m.id, name: m.name, manifest: `plugins/${e.slug}/manifest.json`,
+        type: m.type, adult: m.adult, version: m.version, description: m.description,
+      };
+    }),
+  }, null, 2) + '\n');
   report.push('---', '', '注：全部为 VM 侧 mock-host 测试，未真机验证；封面与播放以用户手机导入后实测为准。', '');
   writeFileSync(join(ROOT, 'report.md'), report.join('\n'));
   console.log(`\n完成：${index.length} 个插件通过，见 index.json / report.md`);

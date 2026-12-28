@@ -1,0 +1,77 @@
+{
+  "name": "iduanju-adult-plugins",
+  "plugins": [
+    {
+      "id": "com.huangjunjie.eporner",
+      "name": "Eporner",
+      "manifest": "plugins/eporner/manifest.json",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "Eporner（www.eporner.com）：最新/热门、完整分类/标签（84 个）、搜索、详情播放；付费/登录内容不绕过"
+    },
+    {
+      "id": "com.huangjunjie.porntrex",
+      "name": "PornTrex",
+      "manifest": "plugins/porntrex/manifest.json",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "PornTrex（www.porntrex.com）：最新/热门、完整分类/标签（95 个）、搜索、详情播放；付费/登录内容不绕过"
+    },
+    {
+      "id": "com.huangjunjie.xvideos",
+      "name": "XVIDEOS",
+      "manifest": "plugins/xvideos/manifest.json",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "XVIDEOS（www.xvideos.com）：最新/热门、完整分类/标签（2000 个）、搜索、详情播放；付费/登录内容不绕过"
+    },
+    {
+      "id": "com.huangjunjie.pornhub",
+      "name": "Pornhub",
+      "manifest": "plugins/pornhub/manifest.json",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "Pornhub（www.pornhub.com）：最新/热门、完整分类/标签（151 个）、搜索、详情播放；付费/登录内容不绕过"
+    },
+    {
+      "id": "com.huangjunjie.youporn",
+      "name": "YouPorn",
+      "manifest": "plugins/youporn/manifest.json",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "YouPorn（www.youporn.com）：最新/热门、完整分类/标签（82 个）、搜索、详情播放；付费/登录内容不绕过"
+    },
+    {
+      "id": "com.huangjunjie.thumbzilla",
+      "name": "Thumbzilla",
+      "manifest": "plugins/thumbzilla/manifest.json",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "Thumbzilla（www.thumbzilla.com）：最新/热门、完整分类/标签（39 个）、搜索、详情播放；付费/登录内容不绕过"
+    },
+    {
+      "id": "com.huangjunjie.tube8",
+      "name": "Tube8",
+      "manifest": "plugins/tube8/manifest.json",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "Tube8（www.tube8.com）：最新/热门、完整分类/标签（75 个）、搜索、详情播放；付费/登录内容不绕过"
+    },
+    {
+      "id": "com.huangjunjie.redtube",
+      "name": "RedTube",
+      "manifest": "plugins/redtube/manifest.json",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "RedTube（www.redtube.com）：最新/热门、完整分类/标签（77 个）、搜索、详情播放；付费/登录内容不绕过"
+    }
+  ]
+}
